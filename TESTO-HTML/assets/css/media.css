@@ -1,0 +1,596 @@
+/* (0-575) 1rem=*/
+/* 1rem = 8px */
+@media screen and (max-width: 575px) {
+    html {
+        font-size: 50%;
+    }
+
+    .datas li a img {
+        height: 6rem;
+        width: 6rem;
+    }
+
+    .red-circle {
+        top: 3rem !important;
+    }
+
+    .img {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        margin: 0 auto;
+    }
+
+    .burger123 {
+        width: 100% !important;
+    }
+
+    .menu-star a i {
+        padding-left: 47rem;
+    }
+
+    .county-data h3 {
+        text-align: center;
+    }
+
+    .county-data h2 {
+        text-align: center;
+    }
+
+    .box-burger img {
+        height: 7rem !important;
+    }
+
+    .county-data p {
+        text-align: center !important;
+    }
+
+    .common-btns {
+        margin-left: 10rem;
+    }
+
+    #the-county {
+        background-size: 100% 100%;
+        height: auto !important;
+    }
+
+    /* .red-circle {
+        right: 17rem !important;
+    } */
+
+    .p-data img {
+        height: 11rem !important;
+    }
+
+    .los {
+        padding-left: 0 !important;
+    }
+
+    .p-data {
+        padding-top: 3rem;
+    }
+
+    .p-data p {
+        max-width: 90% !important;
+    }
+
+    .e-shop-data img {
+        display: none;
+    }
+
+    .e-shop h2 {
+        font-size: 3rem !important;
+    }
+
+    .e-shop h3 {
+        font-size: 4rem !important;
+    }
+
+    .detail-sliders {
+        text-align: center;
+    }
+
+    #save-up {
+        height: 36rem !important;
+    }
+
+    #map {
+        height: auto !important;
+    }
+
+    .last-footer {
+        column-gap: 10px;
+    }
+
+    .img img {
+        height: 30rem !important;
+        margin: 0 auto;
+    }
+
+    #about {
+        padding-bottom: 0;
+    }
+
+    .img-data h2 {
+        padding-left: 0rem !important;
+        font-size: 4.4rem !important;
+    }
+
+    .heder-container img {
+        height: 3rem;
+        max-width: 20%;
+    }
+
+    .heder-detail h2 {
+        font-size: 7rem !important;
+        padding-top: 5rem;
+
+    }  
+    .heder-container img {
+        height: auto !important;
+       
+    }
+    .heder-detail p {
+        color: white;
+        font-size: 1rem;
+    }
+
+    .heder-detail h2 {
+        font-size: 2rem !important;
+    }
+    .heder-detail h2 {
+        padding-top: 0rem !important;
+    }
+    .heroslider img {
+        width: 100%;
+        height: 40vh !important;
+    }
+}
+
+/* (576-767) sm */
+/* 1rem = 8px */
+@media screen and (min-width: 576px) {
+    html {
+        font-size: 50%;
+    }
+
+    #about {
+        padding-bottom: 60rem;
+    }
+
+    .img-data h2 {
+        padding-left: 3rem !important;
+        font-size: 5.4rem !important;
+    }
+
+    .box-burger img {
+        height: 10rem;
+    }
+
+    .red-circle {
+        top: 5rem;
+    }
+
+    .img {
+        display: flex;
+        height: 60rem;
+        padding-left: 1.5rem;
+        margin: 0 auto;
+    }
+
+    .img-data h2 {
+        font-size: 5.4rem;
+        padding-left: 3rem;
+
+    }
+
+    .last-footer {
+        column-gap: 0px;
+    }
+
+    .menu-star a i {
+        padding-left: 50rem;
+    }
+
+    .img {
+        height: 60rem;
+    }
+
+    .burger123 {
+        width: 100% !important;
+    }
+
+    .county-data h3 {
+        text-align: center;
+    }
+
+    .county-data h2 {
+        text-align: center;
+    }
+
+    .county-data p {
+        text-align: center !important;
+    }
+
+    .common-btns {
+        margin-left: 17rem;
+    }
+
+    #the-county {
+        background-size: 100% 100%;
+        height: auto !important;
+    }
+
+    /* .red-circle {
+        right: 14rem !important;
+    } */
+    .p-data img {
+        height: 7rem !important;
+    }
+
+    .los {
+        padding-left: 0 !important;
+    }
+
+    .event-data {
+        justify-content: center !important;
+    }
+
+    .p-data {
+        padding-top: 4rem;
+    }
+
+    .datas li a img {
+        height: 8rem;
+        width: 8rem;
+    }
+
+    .p-data p {
+        max-width: 90% !important;
+    }
+
+    .e-shop-data img {
+        display: none;
+    }
+
+    .e-shop h2 {
+        font-size: 4rem;
+    }
+
+    .e-shop h3 {
+        font-size: 6rem;
+    }
+
+    #save-up {
+        height: 42rem;
+    }
+
+    #map {
+        height: 60vh;
+    }
+
+    #map {
+        height: 40vh !important;
+    }
+
+    .heder-container img {
+        height: auto !important;
+       
+    }
+
+    .heder-detail h2 {
+        font-size: 3rem;
+    }
+
+    .heroslider img {
+        height: 60vh;
+    }
+
+    .heder-detail h2 {
+        font-size: 10rem !important;
+    }
+    .heder-detail h2 {
+        padding-top: 7rem;
+    }
+}
+
+/* (768-991) md */
+/* 1rem = 9px */
+@media screen and (min-width: 768px) {
+
+    html {
+        font-size: 56.25%;
+    }
+
+    #about {
+        padding-bottom: 10rem;
+    }
+
+    .img-data h2 {
+        padding-left: 0rem;
+
+    }
+
+    .img {
+        margin: 0;
+    }
+
+    .burger123 {
+        width: 100% !important;
+    }
+
+    .menu-star a i {
+        padding-left: 65rem;
+    }
+
+    .county-data h3 {
+        text-align: center;
+    }
+
+    .county-data h2 {
+        text-align: center;
+    }
+
+    .county-data p {
+        text-align: center !important;
+    }
+
+    .common-btns {
+        margin-left: 25rem;
+    }
+
+    #the-county {
+        background-size: 100% 100%;
+        height: auto !important;
+    }
+
+
+    .p-data img {
+        height: 8rem !important;
+    }
+
+
+    /* .datas {
+        margin: 0 auto !important;
+    } */
+
+    .los {
+        padding-left: 7rem;
+    }
+
+    .datas {
+        max-width: 80%;
+    }
+
+    .tuna-datas {
+        justify-content: center !important;
+    }
+
+    .event-data {
+        justify-content: center !important;
+    }
+
+    /* .p-data {
+        padding-top: 13rem;
+    } */
+    .p-data p {
+        max-width: 55%;
+    }
+
+    .e-shop-data img {
+        display: none;
+    }
+
+    .e-shop-data img {
+        display: none;
+    }
+
+    #map {
+        height: 50vh !important;
+    }
+
+    .heder-container img {
+        height: 7rem;
+        max-width: 24%;
+    }
+
+    .heder-detail h2 {
+        font-size: 9rem;
+    }
+
+    .heder-container img {
+        height: auto;
+       
+    }
+    
+    .heroslider img {
+        width: 100%;
+        height: 90vh !important;
+    }
+}
+
+/* (992-1199) lg */
+/* 1rem = 9px */
+@media screen and (min-width: 992px) {
+    .img {
+        display: flex;
+        height: 60rem;
+        padding-left: 1.5rem;
+    }
+
+    .img-data h2 {
+        padding-left: 0rem;
+
+    }
+
+    .datas li a img {
+        padding-left: 0px;
+    }
+
+
+    .menu-star a i {
+        padding-left: 38rem;
+    }
+
+    .burger123 {
+        width: 58% !important;
+    }
+
+    .county-data h3 {
+        text-align: center;
+    }
+
+    .county-data h2 {
+        text-align: center;
+    }
+
+    .county-data p {
+        text-align: center !important;
+    }
+
+    .common-btns {
+        margin-left: 30rem;
+    }
+
+    #the-county {
+        background-size: 100% 100%;
+        height: auto !important;
+    }
+
+    /* .red-circle {
+        right: 54rem !important;
+    } */
+    .box-burger h2 {
+        text-align: center !important;
+    }
+
+    .p-data img {
+        height: 11rem !important;
+    }
+
+    .tuna-datas {
+        justify-content: space-between;
+    }
+
+    .event-data {
+        justify-content: space-between;
+    }
+
+    .e-shop-data img {
+        display: block;
+    }
+
+    #map {
+        height: 50vh !important;
+    }
+    .heroslider img {
+        width: 100%;
+        height: 100vh !important;
+    }
+    .heder-detail h2 {
+        font-size: 22rem !important;
+    }
+}
+
+/* (1200-1399) xl */
+/* 1rem = 10px */
+@media screen and (min-width: 1200px) {
+    html {
+
+        font-size: 62.5%;
+    }
+
+    .img {
+        display: flex;
+        height: 60rem;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    .img-data h2 {
+        padding-left: 3rem;
+
+    }
+
+    .menu-star a i {
+        padding-left: 12rem;
+    }
+
+    .county-data {
+        padding: 5rem 0 5rem 0;
+        float: left;
+    }
+
+    .county-data h3 {
+        float: left;
+
+    }
+
+    .county-data h2 {
+        width: 40%;
+    }
+
+    .county-data p {
+        text-align: left !important;
+    }
+
+    .common-btns {
+        margin-left: 0;
+    }
+
+    #the-county {
+        background-size: 100% auto;
+        height: 100vh;
+    }
+
+    /* .red-circle {
+        right: 32rem;
+    } */
+
+    .box-burger h2 {
+        text-align: center !important;
+    }
+
+    .p-data img {
+        height: 11rem !important;
+    }
+
+    .p-data {
+        padding-top: 4rem;
+    }
+
+    .p-data p {
+        max-width: 55% !important;
+    }
+
+    #map {
+        height: 90vh !important;
+    }
+
+    .abc {
+        display: flex;
+        margin: 0 auto;
+    }
+    .heder-detail h2 {
+        font-size: 14rem !important;
+    }
+    .heroslider img {
+        width: 100%;
+        height: 100vh;
+    }
+}
+
+/* (1400-any) xxl  */
+/* 1rem = 10px */
+@media screen and (min-width: 1400px) {
+    .abc {
+        display: flex;
+        margin: 0 auto;
+    }
+    .heder-detail h2 {
+        font-size: 18rem !important;
+    }
+    .heroslider img {
+        width: 100%;
+        height: 100vh;
+    }
+}
